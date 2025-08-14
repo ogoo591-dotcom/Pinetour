@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pinetour CLASS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="body">
+    <header class="header">
+      <img src="logo 1.png" alt="logo" class="logo header-logo" />
+      <nav class="nav">
+        <button class="Huree" style="left: 500px">Home</button>
+        <button class="Huree" style="left: 600px">About</button>
+        <button class="Huree" style="left: 700px">Contact</button>
+      </nav>
+      <button class="ehnii-vgs user-icon">
+        <img src="Vector.png" alt="user" class="icon-sm" />
+      </button>
+      <button class="EN-tag">EN</button>
+    </header>
+
+    <section class="hero-section">
+      <h1 class="ehnii-vgs magic">PURE MAGIC</h1>
+      <h1 class="ehnii-vgs awaits">AWAITS!</h1>
+      <h1 class="ehnii-vgs year">2024</h1>
+      <img class="back-image" src="Hero.png" alt="hero" />
+    </section>
+
+    <section class="destinations">
+      <img class="back-image" src="Location.png" alt="Location" />
+      <!-- Example destination card -->
+      <div class="destination" style="top: 700px; left: 20px">
+        <div class="lake-color"></div>
+        <div class="lake-color" style="top: 20px; left: 15px"></div>
+        <img class="lake-color" src="img 1.png" alt="img1" style="top: 10px; left: 8px" />
+        <h1 class="text-vg" style="top: 150px; left: 30px">AMARBAYASGALANT<br />MONASTERY</h1>
+      </div>
+      <!-- Add other destinations similarly -->
+    </section>
+
+    <section class="roadmap">
+      <h1 class="section-title">Destination of Our Agency</h1>
+      <img class="back-image" src="Roadmap.png" alt="roadmap" />
+      <!-- Example roadmap step -->
+      <div class="check" style="top: 1300px; left: 110px; background-color: burlywood"></div>
+      <button class="day-back" style="top: 1310px; left: 400px">Day1</button>
+      <h1 class="Ners" style="top: 1300px; left: 150px">Sukhbaatar square</h1>
+      <h1 class="check-vg" style="top: 1325px">Ulaanbator</h1>
+      <img class="map-pin2" src="mappin-2.png" alt="mappin" style="top: 1330px; left: 148px" />
+      <!-- Add other roadmap days similarly -->
+    </section>
+
+    <section class="pricing">
+      <h1 class="section-title">Pricing of Our Agency</h1>
+      <img class="back-image" src="Footer.png" alt="Footer" />
+      <h1 class="sub-title">Choose A Package That's Right For You</h1>
+
+      <!-- Budget Package -->
+      <div class="box" style="left: 20px">
+        <img class="zurkh" src="IconButton 1.png" alt="IconButton" />
+        <h1 class="deed-package">Budget Package</h1>
+        <h1 class="dollar">500$</h1>
+        <h1 class="budeg-vg">Essentials Covered</h1>
+        <h1 class="includes">Includes:</h1>
+        <ul class="package-list">
+          <li>Group transportation (shared van/bus)</li>
+          <li>Standard accommodation (yurt or guesthouse)</li>
+          <li>Guided lake tour</li>
+          <li>1 meal per day (breakfast)</li>
+        </ul>
+      </div>
+      <div class="select-package-color" style="left: 40px"></div>
+      <h1 class="select-package" style="left: 140px">Select package</h1>
+
+      <!-- Standard Package -->
+      <div class="box" style="left: 430px">
+        <img class="zurkh" src="IconButton 1.png" alt="IconButton" />
+        <h1 class="deed-package">Standard Package</h1>
+        <h1 class="dollar">800$</h1>
+        <h1 class="budeg-vg">Balanced Adventure</h1>
+        <h1 class="includes">Includes:</h1>
+        <ul class="package-list">
+          <li>Comfortable transportation (mini-bus)</li>
+          <li>Mid-range accommodation (private yurt or lodge)</li>
+          <li>Guided lake tour + nearly hiking</li>
+          <li>2 meals per day (breakfast and dinner)</li>
+        </ul>
+      </div>
+      <div class="select-package-color" style="left: 455px"></div>
+      <h1 class="select-package" style="left: 570px">Select package</h1>
+
+      <!-- Luxury Package -->
+      <div class="box" style="left: 830px">
+        <img class="zurkh" src="IconButton 1.png" alt="IconButton" />
+        <h1 class="deed-package">Luxury Package</h1>
+        <h1 class="dollar">1200$</h1>
+        <h1 class="budeg-vg">Ultimate Comfort</h1>
+        <h1 class="includes">Includes:</h1>
+        <ul class="package-list">
+          <li>Private transportation (SUV)</li>
+          <li>Luxury accommodation (Lakefront lodge)</li>
+          <li>Guided tours (lake + reindeer herder experience)</li>
+          <li>All meals included (local cuisine)</li>
+        </ul>
+      </div>
+      <div class="select-package-color" style="left: 850px"></div>
+      <h1 class="select-package" style="left: 960px">Select package</h1>
+    </section>
+
+    <footer class="footer">
+      <div class="fb-insta-box" style="left: 110px">
+        <img class="fb-insta-icon" src="Facebook Icon.png" alt="Facebook" />
+        <h1 class="fb-intsa">Facebook</h1>
+      </div>
+      <div class="fb-insta-box" style="left: 270px">
+        <img class="fb-insta-icon" src="Instagram Icon.png" alt="Instagram" />
+        <h1 class="fb-intsa">Instagram</h1>
+      </div>
+      <img class="logo footer-logo" src="logo 1.png" alt="logo" />
+    </footer>
+
+    <div>
+      <img class="map-pointer" src="MapPin 1.png" alt="mappin 1" />
+    </div>
+  </body>
+</html>
